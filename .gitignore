@@ -1,0 +1,22 @@
+# Claude Code local settings (may contain tokens)
+.claude/settings.local.json
+
+# Firebase config (contains API keys)
+todo/GoogleService-Info.plist
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# Build artifacts
+build/
+DerivedData/
+*.o
+*.d
+
+# macOS
+.DS_Store
+
+# SPM
+.build/
